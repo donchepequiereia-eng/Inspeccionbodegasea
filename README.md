@@ -1,2 +1,2 @@
 # Inspeccionbodegasea
-Contiene el formulario de inspección de bodegas contratistas.
+Prueba del formulario de inspecciones de bodegas contratistas
